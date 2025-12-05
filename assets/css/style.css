@@ -1,0 +1,5 @@
+/* style.css - look & feel simple pero pulido */
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.card:hover { transform: translateY(-4px); transition: all .2s ease; box-shadow: 0 6px 20px rgba(0,0,0,.06); }
+.table-avatar img { width:48px; height:48px; object-fit:cover; border-radius:6px; }
+.badge-category { border-radius:6px; padding:.35rem .6rem; color:#fff; font-weight:600; }
